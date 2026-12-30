@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"AI data analyst agent: upload a CSV, ask in plain English, get SQL, pandas Python, charts and an explained answer.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"ai-data-analyst-agent","scripts":{"start":"node server.js","test":"node --test"},"version":"1.0.0"}
